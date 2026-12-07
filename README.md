@@ -4,7 +4,7 @@ Elden Ring ve **Shadow of the Erdtree** için ücretsiz, açık kaynaklı Türk�
 
 ## İndirme ve kurulum
 
-1. [Releases](../../releases) bölümünde **Assets** listesinden Windows ZIP'ini indir.
+1. [Releases](https://github.com/OnePlayerYT/Turkce-Yama-Merkezi/releases) bölümünde **Assets** listesinden Windows ZIP'ini indir.
 2. ZIP'in tamamını bir klasöre çıkar. TurkceYamaMerkezi.exe dosyasına çift tıkla. Dosyalar klasörünü EXE'nin yanında tut.
 3. Steam'de Elden Ring dilini **English** seç. Program oyunu bulamazsa Klasörü değiştir seçeneğiyle oyunun Game klasörünü göster.
 4. İsim tercihini seç ve **Türkçe Yamayı Kur** düğmesine bas. Kurulum tamamlanınca **Türkçe Oyna** ile başlat.
