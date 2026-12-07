@@ -1,0 +1,10 @@
+﻿[package]
+name = "TurkceYamaMerkezi"
+version = "0.9.11"
+edition = "2021"
+
+[profile.release]
+opt-level = "s"
+lto = true
+panic = "abort"
+strip = true

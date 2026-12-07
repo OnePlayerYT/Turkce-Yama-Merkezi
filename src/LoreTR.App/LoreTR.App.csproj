@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <!-- LoreTR masaüstü uygulaması (WPF, tek ekran; 0.7). Bütün işler LoreTR.PatchEngine üzerinden yapılır; arayüz sahte veri göstermez. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>TurkceYamaMerkezi</AssemblyName>
+    <RootNamespace>LoreTR.App</RootNamespace>
+    <PlatformTarget>x64</PlatformTarget>
+    <Version>0.9.11</Version><SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Product>Türkçe Yama Merkezi</Product>
+    <Description>Oyunlar için ücretsiz Türkçe yama programı</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LoreTR.PatchEngine\LoreTR.PatchEngine.csproj" />
+    <ProjectReference Include="..\LoreTR.Updates\LoreTR.Updates.csproj" />
+    <ProjectReference Include="..\LoreTR.Fonts\LoreTR.Fonts.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\app.ico" />
+    <Resource Include="Assets\logo.png" />
+    <Resource Include="Assets\Fonts\*.ttf" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\Fonts\*.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Assets\*.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\external\SoulsFormatsNEXT\LICENSE" Link="Assets\SoulsFormatsNEXT-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

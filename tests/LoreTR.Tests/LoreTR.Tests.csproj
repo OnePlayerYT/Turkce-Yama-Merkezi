@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Bağımlılıksız test çalıştırıcısı: "dotnet run" ile tests/LoreTR.Tests projesi çalıştırılır. Başarısız test varsa çıkış kodu 1. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <PlatformTarget>x64</PlatformTarget>
+    <!-- Yazı tipi testleri Windows yazı tipi motorunu (WPF) kullanır -->
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="System.IO" />
+    <Using Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\LoreTR.Translation\LoreTR.Translation.csproj" />
+    <ProjectReference Include="..\..\src\LoreTR.GameData\LoreTR.GameData.csproj" />
+    <ProjectReference Include="..\..\src\LoreTR.PatchEngine\LoreTR.PatchEngine.csproj" />
+    <ProjectReference Include="..\..\src\LoreTR.Updates\LoreTR.Updates.csproj" />
+    <ProjectReference Include="..\..\src\LoreTR.Fonts\LoreTR.Fonts.csproj" />
+  </ItemGroup>
+</Project>

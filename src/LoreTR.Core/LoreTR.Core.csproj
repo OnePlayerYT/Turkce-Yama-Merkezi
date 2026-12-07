@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Ortak yardımcılar: metin özeti, JSON ayarları, JSONL okuma/yazma. Hiçbir dış bağımlılığı yoktur. -->
+</Project>

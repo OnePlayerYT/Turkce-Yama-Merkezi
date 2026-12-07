@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Çeviri veri modeli, kategoriler, terim belirteçleri, Türkçe ek motoru, metin doğrulayıcı. Oyuncu uygulamasında da kullanılır. -->
+  <ItemGroup>
+    <ProjectReference Include="..\LoreTR.Core\LoreTR.Core.csproj" />
+  </ItemGroup>
+</Project>

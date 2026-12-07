@@ -1,0 +1,12 @@
+<Project>
+  <!-- LoreTR projelerinin ortak ayarları (external/ altındaki üçüncü taraf projeler hariç tutulur) -->
+  <PropertyGroup Condition="!$(MSBuildProjectDirectory.Contains('external'))">
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Authors>LoreTR</Authors>
+    <Copyright>LoreTR katkıcıları — GPL-3.0-or-later</Copyright>
+  </PropertyGroup>
+</Project>

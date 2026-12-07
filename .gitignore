@@ -1,0 +1,21 @@
+# Derleme çıktıları
+bin/
+obj/
+
+# Aşama 2 prototipi: dış kaynaklar, indirilenler ve araçlar depoya girmez
+prototype/external/
+prototype/downloads/
+prototype/tools/
+
+# Oyundan çıkarılan orijinal dosyalar FromSoftware'e aittir ve ASLA yayımlanmaz
+prototype/work/
+# Özel çalışma alanı: İngilizce kaynak önbelleği, pilot çıktıları, model yanıt önbelleği, değerlendirme sayfası
+/work/
+
+# Dış kaynak kopyaları (git'e alınınca alt modül olacak; bkz. external/README.md)
+external/SoulsFormatsNEXT/
+
+# Gizli anahtarlar asla depoya girmez
+*.key
+*.minisign
+.env

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- YALNIZCA GELİŞTİRİCİ: kaynak çıkarma, terim adayları, örnek küme, OpenRouter çeviri hattı, karşılaştırma.
+       Oyunculara dağıtılmaz. API anahtarı yalnızca OPENROUTER_API_KEY ortam değişkeninden okunur. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>loretr-dev</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\LoreTR.GameData\LoreTR.GameData.csproj" />
+    <ProjectReference Include="..\..\src\LoreTR.Translation\LoreTR.Translation.csproj" />
+    <ProjectReference Include="..\..\src\LoreTR.PatchEngine\LoreTR.PatchEngine.csproj" />
+    <ProjectReference Include="..\..\src\LoreTR.Updates\LoreTR.Updates.csproj" />
+  </ItemGroup>
+</Project>

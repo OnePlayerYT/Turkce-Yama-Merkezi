@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- LoreTR komut satırı (Aşama 4): algıla, derle, kur, başlat, kaldır, doğrula. Masaüstü arayüzü (Aşama 5) aynı motoru kullanır. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>loretr</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\LoreTR.PatchEngine\LoreTR.PatchEngine.csproj" />
+  </ItemGroup>
+</Project>

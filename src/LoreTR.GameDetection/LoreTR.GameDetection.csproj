@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Steam ve Elden Ring kurulumunu algılama (salt-okunur): kütüphaneler, appmanifest, exe sürümü, DLC, dil, diğer modlar. -->
+  <PropertyGroup>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+</Project>

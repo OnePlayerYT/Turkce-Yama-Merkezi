@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- FromSoftware dosyaları: şifreli arşivden okuma (BHD5/BDT), msgbnd/FMG, Scaleform GFX fontları. -->
+  <PropertyGroup>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\external\SoulsFormatsNEXT\SoulsFormats\SoulsFormats.csproj" />
+    <ProjectReference Include="..\LoreTR.Core\LoreTR.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Güncelleme kanalı: minisign uyumlu Ed25519 imza doğrulama, imzalı manifest, güvenli indirme ve zip açma,
+       çeviri paketi ve me3 kurulumu (SECURITY_AND_UPDATE_PLAN §4–§6). -->
+  <ItemGroup>
+    <ProjectReference Include="..\LoreTR.Core\LoreTR.Core.csproj" />
+    <PackageReference Include="BouncyCastle.Cryptography" Version="2.4.0" />
+  </ItemGroup>
+</Project>
