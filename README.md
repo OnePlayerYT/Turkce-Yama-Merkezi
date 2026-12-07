@@ -108,4 +108,4 @@ dotnet run --project tests/LoreTR.Tests
 
 Elden Ring, FromSoftware ve Bandai Namco’nun ticari markasıdır. Yama oluşturulurken oyun dosyaları, oyunun kendi yazı tipleri ve Oodle kütüphanesi kullanıcının oyun kopyasından okunur.
 
-*Yapay zekâ kullanımı — Oyun içi Türkçe çeviri yapay zekâ yardımıyla hazırlandı. Sayfanın kapak görseli OpenAI ImageGen ile oluşturuldu. Açıklamanın biçimlendirilmesinde ChatGPT kullanıldı. Kurulum görseli uygulamanın ekran görüntüsüdür.*
+*Yapay zekâ kullanımı — Oyun içi Türkçe çeviri yapay zekâ yardımıyla hazırlandı.*
