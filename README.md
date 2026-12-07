@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/OnePlayerYT/Turkce-Yama-Merkezi/releases/download/v0.9.11/Turkce-Yama-Merkezi-0.9.11-Elden-Ring.zip"><strong>↓ Windows 64 bit ZIP’i indir</strong></a>
+  · <a href="https://github.com/OnePlayerYT/Turkce-Yama-Merkezi/releases/download/v0.9.11/Turkce-Yama-Merkezi-0.9.11-Source-Code.zip"><strong>↓ Kaynak kodu ZIP</strong></a>
   · <a href="https://github.com/OnePlayerYT/Turkce-Yama-Merkezi/releases/tag/v0.9.11">Sürüm 0.9.11</a>
   · <a href="https://github.com/OnePlayerYT/Turkce-Yama-Merkezi/issues">Geri bildirim</a>
   · <a href="https://www.youtube.com/@OnePlayerT">One Player</a>
